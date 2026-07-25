@@ -67,6 +67,9 @@ streamlit run app.py
 - Doctor Dashboard
 - User Authentication
 
+"Why is it called an AI Medical Intelligence Platform?"
+"The project is called an AI Medical Intelligence Platform because it is not limited to disease prediction. It combines multiple AI-based functionalities such as chest X-ray analysis, CNN-based disease detection, Grad-CAM explainability, AI medical report generation, PDF report download, and prediction history management into a single integrated platform. Currently, the platform is implemented for chest X-ray pneumonia detection, but it can be extended to support other diseases in the future."
+
 ## Author
 
 Gedam Sindhu
